@@ -59,6 +59,7 @@ npm run dev
 ```
 Open http://localhost:5173
 
+
 ## Notes
 - Do not share your `.env` files. Never put them on GitHub.
 - `seed.js` makes a test admin (`admin@medmarket.in`). Change its password after the first login.
